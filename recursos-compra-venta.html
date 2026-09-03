@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartDriver - Compra y Venta</title>
+  <link rel="stylesheet" href="recursos-compra-venta.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="icon" type="image/png" href="img/Favicon.png">
+</head>
+<body>
+
+  <!-- ===================== HEADER / NAV ===================== -->
+  <header class="site-header">
+    <div class="logo">
+      <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="SmartDriver logo" class="logo-icon">
+      <span class="logo-text">SMARTDRIVER</span>
+    </div>
+    <nav class="menu">
+      <a id="inicioLink" href="welcome.html">INICIO</a>
+      <a id="catalogoLink" href="catalogo.html">CATALOGO</a>
+      <a id="recursosLink" href="Recursos.html" class="active">RECURSOS</a>
+      <a id="contactosLink" href="contactos.html">CONTACTO</a>
+
+      <button id="idiomaBtnEs" class="idioma-btn">
+                <img src="img/ESP.png" alt="Español">
+            </button>
+ 
+            <button id="idiomaBtnEN" class="idioma-btn">
+                <img src="img/UK.png" alt="English">
+            </button>
+    </nav>
+  </header>
+
+ <!-- ===================== HERO ===================== -->
+<section class="resource-hero">
+  <div class="resource-hero__overlay"></div>
+  <img src="img/compra-venta.png" alt="Compra y venta de vehículos" class="resource-hero__img">
+  <div class="resource-hero__content">
+    <div class="resource-hero__icon-box">
+      <i class="fa-solid fa-tags"></i>
+    </div>
+    <div class="resource-hero__text">
+      <h1 id="compraVentaTitle">Compra y Venta</h1>
+      <p id="compraVentaDescription">Toma decisiones inteligentes y realiza transacciones seguros.</p>
+    </div>
+  </div>
+</section>
+  <!-- ===================== CONTENIDO ===================== -->
+  <main class="resource-main">
+
+    <!-- 01 - Antes de comprar -->
+    <article class="resource-card">
+      <div class="resource-card__panel card-panel--1">
+        <div class="resource-card__badge">01</div>
+        <i class="fa-solid fa-clipboard-check resource-card__icon"></i>
+      </div>
+      <div class="resource-card__body">
+        <h2 id="antesDeComprarTitle">Antes de comprar</h2>
+        <ul class="check-list">
+          <li id="antesDeComprarItem1">Revisar el estado general del vehículo.</li>
+          <li id="antesDeComprarItem2">Comprobar el kilometraje.</li>
+          <li id="antesDeComprarItem3">Verificar que los documentos estén en regla.</li>
+          <li id="antesDeComprarItem4">Investigar el historial del vehiculo (reportes de accidentes, dueños anteriores, gravámenes).</li>
+          <li id="antesDeComprarItem5">Comparar precios con vehiculos similares en el mercado.</li>
+        </ul>
+      </div>
+      <div class="resource-card__media">
+        <img src="img/SMARTDRIVER (12).png" alt="Espejo retrovisor en carretera">
+      </div>
+    </article>
+
+    <!-- 02 - Inspección del Vehículo -->
+    <article class="resource-card">
+      <div class="resource-card__panel card-panel--2">
+        <div class="resource-card__badge">02</div>
+        <i class="fa-solid fa-magnifying-glass resource-card__icon"></i>
+      </div>
+      <div class="resource-card__body">
+        <h2 id="inspeccionVehiculoTitle">Inspección del Vehículo</h2>
+        <ul class="check-list">
+          <li id="inspeccionVehiculoItem1">Revisar motor y transmisión.</li>
+          <li id="inspeccionVehiculoItem2">Verificar frenos y neumáticos.</li>
+          <li id="inspeccionVehiculoItem3">Comprobar luces y sistemas eléctricos.</li>
+          <li id="inspeccionVehiculoItem4">Inspeccionar carroceria y posibles daños.</li>
+          <li id="inspeccionVehiculoItem5">Realizar una prueba de manejo</li>
+        </ul>
+      </div>
+      <div class="resource-card__media">
+        <img src="img/SMARTDRIVER.png" alt="Mecánico revisando neumático">
+      </div>
+    </article>
+
+    <!-- 03 - Documentación -->
+    <article class="resource-card">
+      <div class="resource-card__panel card-panel--3">
+        <div class="resource-card__badge">03</div>
+        <i class="fa-solid fa-file-lines resource-card__icon"></i>
+      </div>
+      <div class="resource-card__body">
+        <h2 id="documentacionTitle">Documentación</h2>
+        <ul class="check-list">
+          <li id="documentacionItem1">Verificar que el vendedor sea el propietario.</li>
+          <li id="documentacionItem2">Revisar los documentos del vehículo (tarjeta de circulación, seguro, revisión).</li>
+          <li id="documentacionItem3">Comprobar que no existan multas, gravámenes o inconvenientes legales.</li>
+          <li id="documentacionItem4">Confirmar que los datos del vehículo coincidan con sus documentos.</li>
+        </ul>
+      </div>
+      <div class="resource-card__media">
+        <img src="img/SMARTDRIVER (1).png" alt="Revisión de documentos">
+      </div>
+    </article>
+
+    <!-- 04 - Al vender un vehículo -->
+    <article class="resource-card">
+      <div class="resource-card__panel card-panel--4">
+        <div class="resource-card__badge">04</div>
+        <i class="fa-solid fa-hand-holding-dollar resource-card__icon"></i>
+      </div>
+      <div class="resource-card__body">
+        <h2 id="alVenderVehiculoTitle">Al vender un vehículo</h2>
+        <ul class="check-list">
+          <li id="alVenderVehiculoItem1">Mantener el vehiculo limpio y en buenas condiciones.</li>
+          <li id="alVenderVehiculoItem2">Tener todos los documentos listos.</li>
+          <li id="alVenderVehiculoItem3">Establecer un precio justo y acorde al mercado.</li>
+          <li id="alVenderVehiculoItem4">Realizar la transferencia correctamente en la ATTT.</li>
+        </ul>
+      </div>
+      <div class="resource-card__media">
+        <img src="img/SMARTDRIVER (2).png" alt="Entrega de llaves">
+      </div>
+    </article>
+
+    <!-- 05 - Evita estafas -->
+    <article class="resource-card resource-card--tip">
+      <div class="resource-card__panel card-panel--5">
+        <div class="resource-card__badge">05</div>
+        <i class="fa-solid fa-triangle-exclamation resource-card__icon"></i>
+      </div>
+      <div class="resource-card__body">
+        <h2 id="evitaEstafasTitle">Evita estafas</h2>
+        <ul class="check-list">
+          <li id="evitaEstafasItem1">No entregar el vehiculo sin completar correctamente el proceso de venta.</li>
+          <li id="evitaEstafasItem2">Desconfiar de ofertas demasiado buenas para ser verdad.</li>
+          <li id="evitaEstafasItem3">Comprobar siempre la identidad de la persona y la documentación.</li>
+        </ul>
+      </div>
+      <aside class="tip-box">
+        <i class="fa-regular fa-lightbulb tip-box__icon"></i>
+        <h3 id="consejoSmartDriverTitle">Consejo SmartDriver</h3>
+        <p id="consejoSmartDriverDescription">Si algo no te da confianza, pregunta, verifica y compara.</p>
+        <strong id="masValePrevenirTitle">Mas vale prevenir que lamentar</strong>
+      </aside>
+    </article>
+
+    <!-- Información importante (Panamá / ATTT) -->
+    <section class="info-panel">
+      <div class="info-panel__item">
+        <i class="fa-solid fa-circle-info info-panel__icon"></i>
+        <div>
+          <h3 id="informacionImportanteTitle">Informacion importante (Panamá)</h3>
+          <p id="informacionImportanteDescription">Realiza el traspaso en la ATTT y asegúrate de que el vehículo no tenga multas pendientes en el Municipio de Panamá.</p>
+        </div>
+      </div>
+      <div class="info-panel__divider"></div>
+      <div class="info-panel__item info-panel__item--attt">
+        <img src="img/Logo Attt (1).png" alt="Logo ATTT" class="attt-logo">
+        <div>
+          <h3 id="atttTitle">ATTT</h3>
+          <p id="atttDescription">Autoridad de Transito y Transporte Terrestre</p>
+          <a href="https://transito.gob.pa/" target="_blank" rel="noopener">https://transito.gob.pa/</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Banner final -->
+    <section class="closing-banner">
+      <img src="img/footer llantas.png" alt="Ciudad de noche con vehículo" class="closing-banner__img">
+      <div class="closing-banner__overlay"></div>
+      <div class="closing-banner__content">
+        <i class="fa-solid fa-shield-halved closing-banner__icon"></i>
+        <div>
+          <h2 id="closingBannerTitle">Compra y vende con confianza</h2>
+          <p id="closingBannerDescription">Un buen proceso hoy y te ahorra problemas mañana</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= CONTACTO ================= -->
+  <section class="contacto" id="contacto">
+    <span id="contactoTag" class="contacto-tag">CONTACTO</span>
+    <h2 id="contactoTitle">Estamos para ayudarte</h2>
+    <p  id="contactoDescription" class="contacto-sub">¿Tienes preguntas o deseas más información sobre nuestros vehículos y servicios?</p>
+
+    <div class="contacto-cards">
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/direccion.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-solid fa-map-location-dot"></i>
+        </div>
+        <h3 id="direccionTitle">Dirección</h3>
+        <p id="direccionDescription">Centro Supérate David FEGRJ</p>
+      </div>
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/telefono.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-solid fa-phone"></i>
+        </div>
+        <h3 id="telefonoTitle">Teléfono</h3>
+        <p>6906-6728</p>
+      </div>
+
+      <div class="contacto-card">
+        <div class="contacto-icon">
+          <img src="img/contacto/correo.png" alt="" loading="lazy"
+               onload="this.nextElementSibling.style.display='none'"
+               onerror="this.style.display='none'">
+          <i class="fa-regular fa-envelope"></i>
+        </div>
+        <h3 id="correoTitle">Correo</h3>
+        <p id="correoDescription">Smart.Driver2027@outlook.com</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-inner">
+
+      <div class="footer-col footer-brand">
+        <img src="img/SMART_DRIVER__3_-removebg-preview.png" alt="Smart Driver" onerror="this.style.display='none'">
+        <div class="footer-brand-text">
+          <b>SMARTDRIVER</b>
+          <span id="footerDescription">Conduce informado, llega seguro</span>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+      <div class="footer-col footer-hours">
+        <div class="clock-icon"><i class="fa-regular fa-clock"></i></div>
+        <div>
+          <b id="horarioTitle">Lunes a Viernes</b>
+          <span>8:00 a.m. - 6:00 p.m.</span>
+        </div>
+      </div>
+
+      <div class="footer-divider"></div>
+
+<div class="footer-col footer-social">
+        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="#" aria-label="Facebook" class="fb-circle"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span id="copy">Copyright@SmartDriver</span>
+    </div>
+
+  </footer>
+
+  <script src="recursos-compra-venta.js"></script>
+</body>
+</html>
