@@ -20,7 +20,7 @@ const traducciones = {
 
         retroceder: "< Volver al catálogo",
 
-        "titulo-sequoia": "Prius 2027",
+        titulosequoia: "Prius 2027",
         msrp: "MSRP Inicial: $28,755",
 
         "descripcion-sequoia": "Estilo Moderno",
@@ -51,7 +51,7 @@ const traducciones = {
 
         retroceder: "< Back to Catalog",
 
-        "titulo-sequoia": "Prius 2027",
+        titulosequoia: "Prius 2027",
         msrp: "Starting MSRP: $28,755",
 
         "descripcion-sequoia": "Modern Style",
